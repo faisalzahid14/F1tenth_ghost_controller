@@ -1,0 +1,69 @@
+RACE LAB v0.9 — BENCHMARK RECORD
+
+Pinned simulator commit: ec3b1a4693ed20317e42e57a9454d94b824cec81.
+Backend code/assets were not modified (git diff clean).
+Environment: Python3.12.14, JAX0.12.0.1, Gymnasium0.29.1, NumPy2.3.5, Numba0.68.1.
+Headless F110Env, single agent, ST/RK4, dt=.01, 50Hz controller, 819-beam
+exact LiDAR, original segment-contact collision handling, official centerline
+timing with count_partial_first_lap=False. Tests include an out lap before
+the requested number of full timed laps. No ROS/DDS/RViz or laptop timing.
+
+STEERING COMPARISON — EQUAL LIMITS
+18 gain/blend cases screened in the older approximate model. One representative
+per family then checked in native Gym at cap4, ay3.2, accel1.2, brake1.0,
+preview.45, prediction.08. Seed42, LiDAR sigma.01, no additional delays.
+MAP22.70; hybrid22.76; Pure Pursuit22.86; Stanley26.24 s. LQR variant stopped.
+This ranks only our tested implementations/gains, not all possible controllers.
+The local simplified model ranked hybrid first; native validation ranked MAP
+first, demonstrating why the approximate screen alone is insufficient.
+
+SPEED-ENVELOPE SWEEP
+16 native cases: MAP/hybrid, ay3.2/4.0, accel1.2/1.8, brake1.0/1.4, cap5.
+Each screen required a full timed lap after an out lap and >=.05 m estimated
+raster footprint margin in addition to no native collision flag. All 16
+passed this nominal one-lap screen. Best MAP19.95 s; best hybrid20.02 s.
+These finalists then underwent multi-lap and combined-mismatch testing.
+
+SELECTED NOMINAL MULTI-LAP RESULTS
+Prior balanced:29.45,29.44,29.44 s; approximate margin.06354 m.
+Prior race:22.70,22.69,22.70 s; approximate margin.06467 m.
+Fixed fastest MAP:19.95,19.96,19.96 s; approximate margin.06366 m.
+Adaptive six laps:22.16,20.84,25.06,21.74,25.06,25.30 s; margin.05856 m.
+All above passed with no reported native collision. Native baseline29.44 s
+is close to user-observed29.37 s but does not validate faster ROS operation.
+
+ROBUSTNESS TRADEOFF — DO NOT OMIT FAILURES
+Combined stress:30ms steering/throttle queues, steer gain12.5 instead of
+derived~38.2, mu*.8, LiDAR sigma.02, seed7.
+Prior balanced:41.29,42.09,41.76 s; margin.06937 m.
+Prior race:37.44,36.31,32.81 s; margin.01077 m (fails .05m margin criterion).
+Fixed fastest: protective stop before completing a timed lap. Hybrid fastest
+also stopped. Some prediction/preview alternatives completed but were slow
+or inconsistent; see raw records rather than treating each pass as optimal.
+Adaptive six laps:35.86,33.82,35.82,60.21,33.90,36.19 s; margin.06850 m.
+Adaptive second stress seed123:36.64,35.45,34.54 s; margin.06898 m.
+The60.21 s lap is a genuine outlier; adaptation does not guarantee uniform
+pace. It was selected for completion/margin under mismatch, not globally
+minimum lap time. Fixed fastest also produced19.95,21.23,56.33 s under the
+moderate delay/noise/grip case. Best-lap-only selection would hide this issue.
+
+QUALITY CHECKS
+24 unit/core checks passed. ROS node initialization/callback/control wiring
+for reference/balanced/race/adaptive/qualifying was exercised using stubs,
+including stale/invalid scan zero commands. Stub tests are not ROS integration.
+Python/shell/XML and installed-wheel resource/entry-point checks were performed.
+No actual ROS runtime was available in this environment.
+
+LIMITS
+Clearance numbers are dense sampled footprint/raster estimates, not exact
+geometry proofs; native collision flags are independent. The route is static,
+map-specific levine_obs; new obstacles trigger braking, not a new detour.
+The learned/adapted quantity is pace, not a vehicle model or new map. No
+formal safety guarantee, fastest-ever claim or guaranteed win is established.
+ROS scheduling and real laptop load can alter performance; next evidence
+needed is a live CSV plus all lap times and reported collision count.
+
+RAW DATA
+controller_comparison.json: approximate-model screening.
+gym_sweep_results.json: 16 native envelope cases.
+native_runs.json: native multi-lap, alternate controller, stress and stopped runs.

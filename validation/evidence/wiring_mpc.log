@@ -1,0 +1,4 @@
+stable adapter / velocity conversion / watchdog / deadlines / telemetry PASS
+predictive adapter / velocity conversion / watchdog / deadlines / telemetry PASS
+mpc adapter / velocity conversion / watchdog / deadlines / telemetry PASS
+Changed map startup rejection PASS

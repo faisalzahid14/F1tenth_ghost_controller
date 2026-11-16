@@ -1,0 +1,6 @@
+56 unit tests passed after the final source changes. Tests cover exact tire
+state discretization, cached reference equivalence, footprint-field interpolation,
+compiled/Python preparation, steering range/slew constraints, infeasible-model
+stop, observer behavior and existing live LiDAR protection. New-profile ROS stubs
+passed, including latched deadline stop and CSV consistency. No actual ROS was
+available. Native release_mpc_* use the selected25-point,10ms-footprint kernel.

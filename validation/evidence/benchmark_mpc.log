@@ -1,0 +1,2 @@
+compile/load seconds 19.159305089000554
+{"cases": 30, "median_ms": 0.5398799999056791, "p95_ms": 0.82250805021431, "max_ms": 0.8588369992139633, "max_command_difference": 1.942890293094024e-16, "host_only": true}

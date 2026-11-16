@@ -1,0 +1,610 @@
+[
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      19.95
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.728875982804083,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.06374698474717222,
+    "wall_seconds": 12.831383228302002,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 4.0,
+      "braking": 1.4,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      20.02
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.7148174706071,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.06580436807948248,
+    "wall_seconds": 12.296862602233887,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 4.0,
+      "braking": 1.4,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      20.5
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.47577684717357,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06324108374330692,
+    "wall_seconds": 12.810271263122559,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 4.0,
+      "braking": 1.4,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      20.55
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.477314779373566,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06519680725213506,
+    "wall_seconds": 12.262639999389648,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 4.0,
+      "braking": 1.4,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      20.58
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.44129399515528,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.06368334169754127,
+    "wall_seconds": 14.370707988739014,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 4.0,
+      "braking": 1.0,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      20.64
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.428524196890908,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.06535139797854778,
+    "wall_seconds": 14.449618339538574,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 4.0,
+      "braking": 1.0,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      21.0
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.261425235444754,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06319017427674603,
+    "wall_seconds": 14.187788248062134,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 4.0,
+      "braking": 1.0,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      21.04
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.262088475311508,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06501712684042361,
+    "wall_seconds": 14.622071504592896,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 4.0,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 4.0,
+      "braking": 1.0,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      21.49
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.563960936613941,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.0647303475139881,
+    "wall_seconds": 12.104985237121582,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 3.2,
+      "braking": 1.4,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      21.55
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.554260835641384,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.06538237244191486,
+    "wall_seconds": 13.637165069580078,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 3.2,
+      "braking": 1.4,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      22.12
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.30124734443789,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06414516872529484,
+    "wall_seconds": 12.029193878173828,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 3.2,
+      "braking": 1.4,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      22.16
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.301765987280187,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06477285350014442,
+    "wall_seconds": 13.957058668136597,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.4,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 3.2,
+      "braking": 1.4,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      22.24
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.258016015273161,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.06621438097322763,
+    "wall_seconds": 15.828268766403198,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 3.2,
+      "braking": 1.0,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      22.69
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.0760036478374015,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06427164311696704,
+    "wall_seconds": 13.38225269317627,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 3.2,
+      "braking": 1.0,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "hybrid",
+    "lap_times": [
+      22.73
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.076297601375638,
+    "max_route_error": 0.1860638077774965,
+    "min_estimated_clearance_m": 0.06482491031453562,
+    "wall_seconds": 15.548890113830566,
+    "configuration": {
+      "mode": "hybrid",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.2,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "hybrid",
+      "lateral-accel": 3.2,
+      "braking": 1.0,
+      "accel-ramp": 1.2
+    },
+    "accepted": true
+  },
+  {
+    "result": "PASS",
+    "backend": "committee_pinned_F110Env",
+    "mode": "map",
+    "lap_times": [
+      23.17
+    ],
+    "seed": 42,
+    "delay_steps": 0,
+    "peak_measured_speed": 4.264123811920223,
+    "max_route_error": 0.1863075999958572,
+    "min_estimated_clearance_m": 0.06480708840647167,
+    "wall_seconds": 13.52247142791748,
+    "configuration": {
+      "mode": "map",
+      "laps": 1,
+      "max_speed": 5.0,
+      "lateral_accel": 3.2,
+      "lookahead": 0.45,
+      "prediction": 0.08,
+      "accel_ramp": 1.8,
+      "braking": 1.0,
+      "gain": 1.0,
+      "hybrid_weight": 0.25,
+      "seed": 42,
+      "noise": 0.01,
+      "delay": 0,
+      "mu_scale": 1.0,
+      "steer_kp": null
+    },
+    "candidate": {
+      "mode": "map",
+      "lateral-accel": 3.2,
+      "braking": 1.0,
+      "accel-ramp": 1.8
+    },
+    "accepted": true
+  }
+]

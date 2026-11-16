@@ -1,0 +1,4 @@
+Creating pinned Gym backend
+Gym reset; beginning physics/scan/contact compilation
+sim time 0.02 wall 3.1
+{"result": "PROTECTIVE_STOP", "mode": "policy", "laps": [], "sim_time": 16.539999999999786, "state": [10.078365335443152, 1.2189106207796871, 1.8242833614349365, 0.00015906612425751516], "reason": "optimized trajectory + dynamic LQR"}

@@ -1,0 +1,8 @@
+Creating pinned Gym backend
+Gym reset; beginning physics/scan/contact compilation
+sim time 0.02 wall 3.0
+Timed lap 1 8.48
+sim time 20.02 wall 23.3
+Timed lap 2 8.51
+Timed lap 3 8.45
+{"result": "PASS", "backend": "committee_pinned_F110Env", "mode": "policy", "lap_times": [8.48, 8.51, 8.45], "seed": 202, "delay_steps": 0, "peak_measured_speed": 11.99012911567184, "max_route_error": 0.21618608923483953, "min_estimated_clearance_m": 0.024831803748765625, "min_pace": 1.0, "wall_seconds": 35.126227140426636, "configuration": {"width_buffer": 0.0, "narrow_ay": 4.0, "width_aware": false, "track": "levine_obs", "start": "practice", "start_dx": 0.0, "start_dy": 0.0, "start_dyaw": 0.0, "corridor": false, "clearance_aware": false, "no_governor": false, "adaptive_pace": false, "strict_tracking": false, "scaled_steering": true, "direct_input": "speed", "plan_prefix": "fast14", "clearance_governor": false, "slew_rate": 3.0, "speed_factor": 1.0, "steering_method": "mpc", "preview_time": 0.08, "mpc_samples": 48, "predictive_blend": false, "predictive_lag": null, "predictive_family": 0, "family": 0, "lead": 0.02, "mode": "policy", "laps": 3, "max_speed": 18.0, "lateral_accel": 10.0, "lookahead": 0.45, "prediction": 0.08, "accel_ramp": 8.0, "braking": 7.0, "gain": 1.0, "hybrid_weight": 0.5, "seed": 202, "noise": 0.02, "jitter_steps": 0, "sensor_lag_steps": 0, "delay": 0, "mu_scale": 1.0, "steer_kp": null}, "mpc_compute_median_ms": 1.6563780004617001, "mpc_compute_p95_ms": 4.564047699841467}

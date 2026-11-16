@@ -1,0 +1,37 @@
+LEVINE_OBS MPC v1.7 — NATIVE COMPARISON,16 NOVEMBER2026
+
+No6second lap. All new lap times are native simulated time, not ROS results.
+ROS reference from user: v1.5 one9.420s lap, zero collisions at capture.
+
+RELEASED MPC CANDIDATE: original trajectory, factor1.0,48samples,8x40ms horizon,
+2CEMiterations,10ms rollout dynamics/footprint checks,25body samples.
+
+release_mpc_nom: PASS; laps=[8.62, 8.64, 8.64, 8.62, 8.59, 8.58]
+  min estimated footprint clearance=0.02788260949905115m; host MPC median/p95ms=1.6075009998530732/4.029155999887735
+release_mpc_delay: PASS; laps=[8.84, 8.74, 8.44, 8.72, 8.42, 8.76]
+  min estimated footprint clearance=0.013824500612576274m; host MPC median/p95ms=1.6174990005310974/3.8318614997479017
+release_mpc_jitter: PASS; laps=[8.39, 8.59, 8.72, 8.51, 8.44, 8.5]
+  min estimated footprint clearance=0.01853785297725491m; host MPC median/p95ms=1.610337500096648/3.7173870001879528
+release_mpc_pose: PASS; laps=[8.61, 8.62, 8.59]
+  min estimated footprint clearance=0.030658530510046925m; host MPC median/p95ms=1.5875930002948735/1.9019581501652283
+paired_lqr100_delay: COLLISION; laps=[]
+mpc_barrier: PASS_BRAKING; laps=[]
+  stationary body-front clearance before barrier=0.16851492612125618m
+mpc_edge30: COLLISION; laps=[10.58]
+
+COMPARATORS:
+preview95_nom: adaptive geometric preview collided in the tested case.
+stanley95_nom: Stanley collided in the tested case.
+residual_l1 trials: feedforward/L1-error correction collided in the tested cases.
+paired_lqr100_delay: same fast reference factor1.0, same seed202/noise.02/delay20ms,
+but augmented LQR; collided before a timed lap. New MPC completed six laps.
+v1.6 reference factor.95 nominal9.00–9.05s is retained separately in its receipts.
+These results do not establish that a controller class is universally superior.
+
+Faster reference trajectories also completed some fast runs but either collided
+with added delay or produced inconsistent lap times. They were not selected.
+Nominal native MPC has zero contact flags across six8.58–8.64s laps. Delayed/noisy
+and jittered/noisy cases also had zero flags, but actual sampled clearance was
+as small as~.0138m. Model feasibility is not certified actual clearance.
+At30ms command delay the new MPC collided after completing one timed lap.
+No actual ROS validation for this version; keep prior packages as fallbacks.

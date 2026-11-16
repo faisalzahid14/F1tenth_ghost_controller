@@ -1,0 +1,5 @@
+Creating pinned Gym backend
+Gym reset; beginning physics/scan/contact compilation
+sim time 0.02 wall 3.2
+{"result": "PROTECTIVE_STOP", "mode": "policy", "laps": [], "sim_time": 15.579999999999712, "state": [2.7827915261808265, 8.12331681939077, 3.112764596939087, 0.00027385952955228277], "reason": "LiDAR protective stop on planned route"}
+{"result": "PASS_BRAKING", "test_only_map_barrier": [2.0, 8.15, 0.15, 1.1], "delay_steps": 2, "noise_sigma_m": 0.02, "final_speed_mps": 0.00027385952955228277, "barrier_clearance_m": 0.16851492612125618, "reference_map_unchanged": true}
