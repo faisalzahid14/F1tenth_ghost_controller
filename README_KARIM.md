@@ -7,9 +7,18 @@ This guide runs the `faisal_obs_mpc` ROS 2 package in the competition's on the `
 - Ubuntu environment with **ROS 2 Jazzy** and `colcon`.
 - The `CIE-KFUPM-F1tenth-Autonomous-Racing-Competition` repository set up as instructed by the organizers, including `starter_ws/.venv`, a built `starter_ws/install`, `f1tenth_gym_ros`, `competition_bringup`, `race_monitor`, and the `levine_obs` map.
 - Python packages `numpy` and `numba>=0.59` in the **starter workspace virtual environment**. The package was tested with Python 3.12 and Numba 0.68.1; use the versions required by your competition checkout.
-- This package placed at `~/controller_ws/src/faisal_obs_mpc` (or adjust the paths below).
+- Access to the private `faisalzahid14/F1tenth_ghost_controller` repository.
 
-If this package is inside a larger GitHub repository such as `ghost_controller`, copy or symlink the `faisal_obs_mpc` directory into `~/controller_ws/src/`. The directory must contain `package.xml`, `setup.py`, `data/`, `routes/`, `config/`, and `launch/`. Keep those data files together; the controller verifies the route assets at startup.
+## Get the controller source
+
+The repository root is the ROS package. Clone it under the package name expected by the commands below:
+
+```bash
+mkdir -p ~/controller_ws/src
+git clone https://github.com/faisalzahid14/F1tenth_ghost_controller.git ~/controller_ws/src/faisal_obs_mpc
+```
+
+The cloned directory must contain `package.xml`, `setup.py`, `data/`, `routes/`, `config/`, and `launch/`. Keep those data files together; the controller verifies the route assets at startup.
 
 ## Build
 
