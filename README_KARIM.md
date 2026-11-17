@@ -9,6 +9,7 @@
 - Uses LiDAR: yes, subscribes to `/scan`
 - Branch or tag to race: `main`
 - Startup time before the car moves: several seconds for first-run Numba compilation, then it waits for fresh odometry and LiDAR. About 5 seconds is an estimate, not a measured guarantee.
+- Maximum speed setpoint the controller may request: `12 m/s` (the simulator may measure a lower actual speed).
 
 The official platform clones this repository, builds it with `colcon build --symlink-install`, starts its own simulator, then runs the command above. The repository root is the ROS package. Do not use `run_practice.sh` or `practice_sim.launch.py` as the official controller entry point; those start a separate practice setup.
 
@@ -45,7 +46,7 @@ cd ~/controller_ws
 colcon build --packages-select faisal_obs_mpc --symlink-install
 ```
 
-If only Numba is missing, run `python -m pip install 'numba>=0.59'` in that activated virtual environment, then repeat the build. If `colcon` cannot find the package, check that `~/controller_ws/src/faisal_obs_mpc/package.xml` exists.
+The organizer's clean build needs no manual install step because its simulator environment already provides NumPy and Numba. For personal practice only, if Numba is missing from your local virtual environment, run `python -m pip install 'numba>=0.59'` there and repeat the build. If `colcon` cannot find the package, check that `~/controller_ws/src/faisal_obs_mpc/package.xml` exists.
 
 ## Run practice
 
@@ -99,3 +100,5 @@ This release supports only the original `levine_obs` map and simulator setup. It
 ### Local ROS three-lap check (17 November 2026)
 
 With the competition simulator's `f1tenth_gym_ros` bridge on `maps/levine_obs`, its standard start pose `(-12, 0, 0)`, the installed `race_monitor`, and the official controller command above, the out-lap completed and the monitor recorded three timed laps: **8.610 s, 8.700 s, and 8.430 s**. No collision events were recorded in the monitor log, and the controller remained running through lap 3. The best recorded lap was **8.430 s**. This was a local ROS reproduction, not a run on the organizer's automated race platform.
+
+A second check used a fresh GitHub clone and the submission guide's `competition_sim_launch.py map_path:=maps/levine_obs` command. Plain `colcon build --symlink-install` passed; `ros2 run faisal_obs_mpc controller` completed the out-lap and timed laps of **8.610 s, 8.610 s, and 8.590 s**, with no collision events in the race monitor. RViz could not render in the headless test session, but the simulator, monitor, and controller continued through lap 3. This also was a local check, not an organizer-scored attempt.
