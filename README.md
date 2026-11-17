@@ -95,3 +95,7 @@ If the controller waits for sensors, check that the simulator is running and bot
 ## Scope and measured results
 
 This release supports only the original `levine_obs` map and simulator setup. It can brake for an unexpected obstacle but does not plan a new route around one. The six nominal laps reported in [BENCHMARKS.txt](BENCHMARKS.txt) took 8.58–8.64 seconds in a **headless native simulation**, with zero recorded collision flags. These are not verified ROS or official race-monitor lap times. A 30 ms command-delay test collided, so check performance in your own ROS setup before relying on it.
+
+### Local ROS three-lap check (17 November 2026)
+
+With the competition simulator's `f1tenth_gym_ros` bridge on `maps/levine_obs`, its standard start pose `(-12, 0, 0)`, the installed `race_monitor`, and the official controller command above, the out-lap completed and the monitor recorded three timed laps: **8.610 s, 8.700 s, and 8.430 s**. No collision events were recorded in the monitor log, and the controller remained running through lap 3. The best recorded lap was **8.430 s**. This was a local ROS reproduction, not a run on the organizer's automated race platform.
