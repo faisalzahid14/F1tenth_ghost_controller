@@ -1,6 +1,5 @@
 """Competition Known obstacle-track controller; no hidden-track use."""
 import csv
-from datetime import datetime
 import math
 import os
 import time
@@ -108,8 +107,7 @@ class CompetitionController(Node):
         self.telemetry = None
         self.telemetry_last = 0.
         self.telemetry_flush = 0.
-        default_log = os.path.expanduser('~/Downloads/faisal_race_logs/obs_'+datetime.now().strftime('%Y%m%d_%H%M%S')+'_'+str(os.getpid())+'.csv')
-        self.declare_parameter('telemetry_file',default_log)
+        self.declare_parameter('telemetry_file','')
         log_path = str(self.get_parameter('telemetry_file').value)
         if log_path:
             try:

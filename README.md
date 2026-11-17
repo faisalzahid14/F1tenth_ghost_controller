@@ -1,6 +1,20 @@
-# Karim's setup guide: Levine obstacle MPC controller
+# Levine obstacle MPC controller
 
-This guide runs the `faisal_obs_mpc` ROS 2 package in the competition's on the `levine_obs` map. The default `mpc` profile is a steering controller with a precomputed route, LiDAR protection, and telemetry. Use the organizer's required launch procedure for official attempts.
+## Official run
+
+- Package: `faisal_obs_mpc`
+- Command: `ros2 run faisal_obs_mpc controller`
+- Extra arguments: none; the default profile is `mpc` on `levine_obs`.
+- Map it is built for: `levine_obs`
+- Uses LiDAR: yes, subscribes to `/scan`
+- Branch or tag to race: `main`
+- Startup time before the car moves: several seconds for first-run Numba compilation, then it waits for fresh odometry and LiDAR. About 5 seconds is an estimate, not a measured guarantee.
+
+The official platform clones this repository, builds it with `colcon build --symlink-install`, starts its own simulator, then runs the command above. The repository root is the ROS package. Do not use `run_practice.sh` or `practice_sim.launch.py` as the official controller entry point; those start a separate practice setup.
+
+The controller subscribes to `/ego_racecar/odom` and `/scan` and publishes `AckermannDriveStamped` on `/drive`. Route and clearance files are installed with the package and located through the ROS package index. Telemetry is off by default; you can enable it in practice with `--ros-args -p telemetry_file:=/path/to/log.csv`.
+
+The practice instructions below run the `faisal_obs_mpc` ROS 2 package on the `levine_obs` map. The default `mpc` profile is a steering controller with a precomputed route and LiDAR protection.
 
 ## Requirements
 
@@ -76,7 +90,7 @@ python validation/check_wiring.py
 python validation/check_attack_wiring.py
 ```
 
-If the controller waits for sensors, check that the simulator is running and both terminals use the same ROS domain. If it reports a changed trajectory asset, restore the original `data/` and `routes/` files. After a watchdog stop caused by stale data or a long control interval, reset the simulator and restart the controller; it does not resume automatically. Logs are written under `~/Downloads/faisal_race_logs/attack_*.csv` by default.
+If the controller waits for sensors, check that the simulator is running and both terminals use the same ROS domain. If it reports a changed trajectory asset, restore the original `data/` and `routes/` files. After a watchdog stop caused by stale data or a long control interval, reset the simulator and restart the controller; it does not resume automatically. Telemetry is off by default; set `telemetry_file` to an absolute output path if you want a CSV log.
 
 ## Scope and measured results
 

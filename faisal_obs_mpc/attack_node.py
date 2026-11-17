@@ -1,7 +1,6 @@
 """ROS adapter for the exact native-validated trajectory policy. Levine_obs only."""
-import csv,hashlib,json,math,os,time
+import csv,hashlib,importlib.util,json,math,os,sys,time
 from pathlib import Path
-from datetime import datetime
 import numpy as np
 import rclpy
 from rclpy.node import Node
@@ -41,8 +40,7 @@ class AttackController(Node):
         self.pub=self.create_publisher(AckermannDriveStamped,'/drive',10)
         self.odom_sub=self.create_subscription(Odometry,'/ego_racecar/odom',self.odom,qos_profile_sensor_data)
         self.scan_sub=self.create_subscription(LaserScan,'/scan',self.scan,qos_profile_sensor_data)
-        log=os.path.expanduser('~/Downloads/faisal_race_logs/attack_'+datetime.now().strftime('%Y%m%d_%H%M%S')+'_'+str(os.getpid())+'.csv')
-        self.declare_parameter('telemetry_file',log);self.telemetry=None
+        self.declare_parameter('telemetry_file','');self.telemetry=None
         log=str(self.get_parameter('telemetry_file').value)
         if log:
             try:
@@ -111,6 +109,15 @@ class AttackController(Node):
         if self.telemetry is not None:self.telemetry.close();self.telemetry=None
 
 def main(args=None):
+    # colcon can generate a /usr/bin/python3 console script even when the
+    # simulator's Python dependencies live in its adjacent virtualenv.
+    if importlib.util.find_spec('numba') is None:
+        gym_share=Path(get_package_share_directory('f1tenth_gym_ros'))
+        for parent in gym_share.parents:
+            candidate=parent/'.venv/bin/python'
+            if candidate.is_file():
+                os.execv(str(candidate),[str(candidate),'-m','faisal_obs_mpc.attack_node',*sys.argv[1:]])
+        raise RuntimeError('Numba is unavailable and the simulator virtual environment was not found')
     rclpy.init(args=args);node=None
     try:
         node=AttackController();rclpy.spin(node)
